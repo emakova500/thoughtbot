@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thoughtbot Clone</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#1a0606;
+    color:white;
+}
+
+/* NAVBAR */
+header{
+    width:100%;
+    padding:20px 60px;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:40px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+}
+
+nav ul li a:hover{
+    color:#ff4d4d;
+}
+
+.btn{
+    background:#ff3d3d;
+    padding:15px 30px;
+    border-radius:40px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+/* HERO SECTION */
+.hero{
+    width:100%;
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-text{
+    max-width:900px;
+}
+
+.hero-text h1{
+    font-size:75px;
+    line-height:1.1;
+    margin-bottom:30px;
+}
+
+.hero-text p{
+    font-size:28px;
+    line-height:1.6;
+    color:#f0eaea;
+}
+
+.hero-text span{
+    color:#ffd166;
+    text-decoration:underline;
+}
+
+.line{
+    width:100%;
+    height:2px;
+    background:#555;
+    margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">thoughtbot</div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Industries</a></li>
+                <li><a href="#">Case Studies</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+        </nav>
+
+        <a href="#" class="btn">Let's get started!</a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Giant Robots Smashing Into<br>Other Giant Robots</h1>
+
+        <p>
+            Written by <span>thoughtbot</span>, your expert partner for design
+            and development.
+        </p>
+
+        <div class="line"></div>
+    </div>
+</section>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#1b0707;
+    color:white;
+    padding:40px;
+}
+
+/* line top */
+hr{
+    border:1px solid #777;
+    margin-bottom:30px;
+}
+
+/* buttons */
+.topics{
+    margin-bottom:50px;
+}
+
+.topics button{
+    padding:15px 30px;
+    border-radius:30px;
+    border:1px solid #777;
+    background:transparent;
+    color:white;
+    font-size:22px;
+    margin-right:15px;
+    cursor:pointer;
+}
+
+.topics .active{
+    background:#f5c118;
+    color:black;
+    border:none;
+}
+
+.topics a{
+    color:white;
+    font-size:22px;
+    text-decoration:underline;
+}
+
+/* text section */
+.post h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.post p{
+    font-size:28px;
+    line-height:1.5;
+    margin-bottom:20px;
+}
+
+.author{
+    color:#f5c118;
+    font-weight:bold;
+}
+
+.tags{
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* subscribe box */
+.box{
+    margin-top:80px;
+    background:#351616;
+    padding:50px;
+    border-radius:8px;
+}
+
+.box h1{
+    font-size:55px;
+    margin-bottom:30px;
+}
+
+.box p{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.input-line{
+    border-bottom:1px solid #999;
+    margin-bottom:30px;
+}
+
+.box button{
+    background:#e92d2d;
+    color:white;
+    border:none;
+    padding:20px 50px;
+    border-radius:40px;
+    font-size:28px;
+    font-weight:bold;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<hr>
+
+<div class="topics">
+    <button class="active">All Topics</button>
+    <button>Design</button>
+    <button>Development</button>
+    <button>Product</button>
+    <a href="#">More topics</a>
+</div>
+
+<div class="post">
+    <h1>Retro-driven development</h1>
+
+    <p>
+        Twenty-four refactor-from-retro commits in a week.
+        How the management system started refactoring itself.
+    </p>
+
+    <p><span class="author">Rob Whittaker</span> - April 28, 2026</p>
+
+    <p class="tags">
+        AI, CLAUDE CODE, MANAGEMENT, GTD, PRODUCTIVITY
+    </p>
+</div>
+
+<div class="box">
+    <h1>Sign up to receive a weekly recap from thoughtbot</h1>
+
+    <p>Your email address</p>
+
+    <div class="input-line"></div>
+
+    <button>Subscribe</button>
+</div>
+
+
+
+
+</body>
+</html>
